@@ -1,6 +1,16 @@
-# Awesome-Healthcare-Life-Sciences-IT
+<p align="center">
+  <img src="assets/banner.svg" alt="Awesome Healthcare &amp; Life Sciences IT Banner" />
+</p>
 
-## Top Healthcare & Life Sciences IT Ecosystem
+<p align="center">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
+
+# 🏥 Awesome-Healthcare-Life-Sciences-IT
+
+## 🧬 Top Healthcare & Life Sciences IT Ecosystem
 
 
 
@@ -40,67 +50,24 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
-## SaaS/Hosted Platforms
+## 📊 Sector Overview & Market Dynamics
 
+The global **Healthcare IT** market is estimated at **$400B–$980B+ in 2026**, while the dedicated **Life Sciences IT & clinical software** segment accounts for **$27B–$33B** (growing at 10%–14% CAGR). The sector exhibits a **concentrated core / fragmented edge** dynamic: enterprise EHR and clinical trial backbones are heavily concentrated among a few dominant incumbents (Epic, Oracle Health, IQVIA, Veeva), whereas specialized AI, genomics, and regional digital health solutions remain highly fragmented.
 
+## ☁️ SaaS/Hosted Platforms
 
-- **[Oracle Health and Life Sciences Solutions (Cerner & Clinical One)](https://oracle.com)**  
-
-  Enterprise healthcare and clinical research suite uniting Millennium/Oracle Health EHR, Clinical One EDC/RTSM trial management, pharmacovigilance safety, and health data intelligence.
-
-
-
-- **[Epic Systems](https://epic.com)**  
-
-  Leading enterprise Electronic Health Record (EHR) platform powering major hospital systems, academic medical centers, MyChart patient portals, and clinical research workflows.
-
-
-
-- **[Veeva Systems (Veeva Vault Clinical & Commercial)](https://veeva.com)**  
-
-  Cloud software platform engineered for life sciences and pharmaceutical companies uniting Electronic Data Capture (EDC), eTMF, regulatory submissions, quality management, and life-sciences CRM.
-
-
-
-- **[athenahealth (athenaOne)](https://athenahealth.com)**  
-
-  Cloud-native EHR, medical billing/revenue-cycle management (RCM), and patient engagement network serving ambulatory practices and health systems.
-
-
-
-- **[Medidata (Dassault Systèmes)](https://medidata.com)**  
-
-  Cloud clinical trial technology platform offering Rave EDC, decentralized clinical trial (DCT) patient portals, clinical data management, and synthetic control arm analytics.
-
-
-
-- **[IQVIA (Clinical & Real-World Analytics)](https://iqvia.com)**  
-
-  Global life-sciences technology and clinical research platform combining real-world evidence (RWE) data, clinical trial orchestration, regulatory compliance, and commercial analytics.
-
-
-
-- **[Flatiron Health](https://flatiron.com)**  
-
-  Oncology-focused health-tech platform delivering OncoEMR cloud clinical software alongside curated real-world oncology data for cancer research and drug development.
-
-
-
-- **[Veradigm (formerly Allscripts)](https://veradigm.com)**  
-
-  Healthcare data and technology platform offering ambulatory EHR, practice management, payer/provider analytics, and clinical research network connectivity.
-
-
-
-- **[eClinicalWorks](https://eclinicalworks.com)**  
-
-  Cloud-based ambulatory EHR, practice management, telehealth, and AI medical-scribe (Sunoh.ai) suite serving outpatient clinics and health centers.
-
-
-
-- **[NextGen Healthcare](https://nextgen.com)**  
-
-  Cloud EHR and practice management platform tailored for specialty ambulatory practices with population health analytics, patient portals, and interoperability APIs.
+| Platform | Description | Company Size (Revenue / Valuation) | Starting Pricing | Free Tier / Trial Limit |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Oracle Health and Life Sciences Solutions (Cerner & Clinical One)](https://oracle.com)** | Enterprise healthcare and clinical research suite uniting Millennium/Oracle Health EHR, Clinical One EDC/RTSM trial management, pharmacovigilance safety, and health data intelligence. | **$57.4B** FY25 corporate revenue (~$5.9B+ Oracle Health) | Starts ~$25/user/mo (modular ambulatory tools); $2M–$5M total for mid-sized hospitals (100–300 beds) | No self-service free trial (0 days); guided enterprise demo only upon sales request |
+| **[IQVIA (Clinical & Real-World Analytics)](https://iqvia.com)** | Global life-sciences technology and clinical research platform combining real-world evidence (RWE) data, clinical trial orchestration, regulatory compliance, and commercial analytics. | **$16.31B** (2025 revenue) | Starts ~$5,000+ for HealthCare Locator SDK packages (+ per-request fees); enterprise quote for OneKey/SmartSolve | Restricted developer trial (500 test queries on HealthCare Locator SDK); no free trial (0 days) for core enterprise software |
+| **[Epic Systems](https://epic.com)** | Leading enterprise Electronic Health Record (EHR) platform powering major hospital systems, academic medical centers, MyChart patient portals, and clinical research workflows. | **$6.7B** (2025 revenue) | Starts ~$400–$670/provider/mo (+ $7K–$30K+ setup via Community Connect); $100K+ standalone | No clinical free trial (0 days); free `open.epic` FHIR developer sandbox only |
+| **[Veeva Systems (Veeva Vault Clinical & Commercial)](https://veeva.com)** | Cloud software platform engineered for life sciences and pharmaceutical companies uniting Electronic Data Capture (EDC), eTMF, regulatory submissions, quality management, and life-sciences CRM. | **$2.75B** (FY25 revenue) | Starts ~$120–$150/user/mo ($110K–$210K+/yr typical enterprise contract + $10K–$50K+ setup) | **Veeva SiteVault Free**: free forever for clinical sites managing up to 20 active studies; no free trial for enterprise Vault |
+| **[athenahealth (athenaOne)](https://athenahealth.com)** | Cloud-native EHR, medical billing/revenue-cycle management (RCM), and patient engagement network serving ambulatory practices and health systems. | **~$1.7B** annual revenue ($5.7B acquisition valuation) | Starts ~$140/provider/mo base EHR or 4%–8% of monthly medical collections | No self-service free trial (0 days); guided demo only via sales consultation |
+| **[eClinicalWorks](https://eclinicalworks.com)** | Cloud-based ambulatory EHR, practice management, telehealth, and AI medical-scribe (Sunoh.ai) suite serving outpatient clinics and health centers. | **$1.3B+** annual revenue | Starts at $449/provider/mo (EHR Only), $599/provider/mo (EHR + PM), or 2.9% of collections (RCM) | No self-service free trial (0 days); free customized software demo via sales |
+| **[NextGen Healthcare](https://nextgen.com)** | Cloud EHR and practice management platform tailored for specialty ambulatory practices with population health analytics, patient portals, and interoperability APIs. | **~$650M** annual revenue ($1.8B acquisition valuation) | Starts ~$300–$550/provider/mo (core EHR & practice management) | No self-service free trial (0 days); guided product demo upon sales consultation |
+| **[Medidata (Dassault Systèmes)](https://medidata.com)** | Cloud clinical trial technology platform offering Rave EDC, decentralized clinical trial (DCT) patient portals, clinical data management, and synthetic control arm analytics. | **~$600M–$650M+** revenue ($5.8B acquisition valuation) | Per-study/site enterprise licensing (~$10K–$50K+ per Phase I study) | No self-service free trial (0 days); formal demo only upon request |
+| **[Veradigm (formerly Allscripts)](https://veradigm.com)** | Healthcare data and technology platform offering ambulatory EHR, practice management, payer/provider analytics, and clinical research network connectivity. | **~$575M–$595M** annual revenue (~$600M market cap) | Starts ~$49–$59/prescriber/mo (Practice Fusion by Veradigm); enterprise quote for Veradigm EHR | No free version or free trial (0 days); free guided software demo upon request |
+| **[Flatiron Health](https://flatiron.com)** | Oncology-focused health-tech platform delivering OncoEMR cloud clinical software alongside curated real-world oncology data for cancer research and drug development. | **~$100M–$500M** est. revenue ($1.9B acquisition valuation by Roche) | Starts ~$1,400/provider/mo (~$16,800/yr per user) + one-time implementation & HL7 interface fees | No self-service free trial (0 days); scheduled guided demo only |
 
 
 
